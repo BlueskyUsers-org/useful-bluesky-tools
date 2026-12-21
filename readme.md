@@ -24,6 +24,7 @@ Always use an app password, never your main password!
 ## Feeds, Labels, and Starter Packs
  - [Bluesky Feed Creator](https://blueskyfeedcreator.com/) - design and customize your Bluesky feeds, no coding knowledge required
  - [Bluesky Labelers](https://www.bluesky-labelers.io/) - searchable index of labelers
+ - [colorspaces](https://colorspaces.org/) - an opt-in labeler for choosing a color badge and joining that color’s list
  - [Bluestream](https://bluestream.deno.dev/) - RSS feed generator
  - [goodfeeds](https://goodfeeds.co/) - custom feed directory/search engine and builder
  - [Graze](https://www.graze.social/) - effortlessly design, deploy, and optimize any algorithm on Bluesky, without a single line of code
