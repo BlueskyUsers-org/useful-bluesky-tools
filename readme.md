@@ -78,6 +78,7 @@ Always use an app password, never your main password!
  - [Blu.Ski](https://blu.ski) - Short links to bluesky profiles
  - [Blueviewer](https://blueviewer.pages.dev/) - Bluesky thread viewer
  - [Bluniversal Comments](https://github.com/joneslloyd/bluniversal-comments) – Start a conversation next to any web page using your Bluesky account
+ - [BskyDo](https://bskydo.com/) - Find photos and videos in public posts, likes, and reposts and save them without signing in
  - [BskyThreadReader](https://bskythreadreader.glitch.me/) - Look at and share any Bluesky Thread without logging in.
  - [Byesky](https://byesky.pirhoo.com/) - Clean-up followings, non-mutuals or simply delete all your subscriptions with ease
  - [cleanfollow-bsky](https://cleanfollow-bsky.pages.dev/) - tool to unfollow inactive or blocked accounts
